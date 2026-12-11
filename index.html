@@ -176,6 +176,18 @@
       @media (min-width: 860px) { .about-grid { grid-template-columns: 1.05fr 1fr; gap: 3.2rem; } }
 
       /* ---------- services menu ---------- */
+      /* team */
+      .team-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }
+      @media (min-width: 760px) { .team-grid { grid-template-columns: repeat(4, 1fr); } }
+      .team-grid li {
+        font-family: var(--serif); font-weight: 600; font-size: 1.5rem; line-height: 1.2;
+        text-align: center; color: var(--gold-bright);
+        background: var(--panel); border: 1px solid var(--line); border-radius: 6px;
+        padding: 1.35rem 0.5rem 1.2rem;
+      }
+      .team-grid li::after { content: ""; display: block; width: 26px; height: 1px; background: var(--gold); margin: 0.55rem auto 0; }
+      .team-cta { text-align: center; margin-top: 2.2rem; }
+
       .services-band { background: var(--bg-2); border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); margin-top: 4.2rem; padding: 4.2rem 0 4.6rem; }
       .menu-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin: -0.6rem auto 2.6rem; max-width: 46rem; }
       .menu-nav a {
@@ -335,6 +347,7 @@
         </a>
         <nav class="main" aria-label="Main">
           <a href="#about">About</a>
+          <a href="#team">Our Team</a>
           <a href="#services">Services</a>
           <a href="#work">Our Work</a>
           <a href="#gift">Gift Certificates</a>
@@ -390,6 +403,30 @@
               <li>Clean, sanitized tools and a relaxing spa atmosphere</li>
               <li>Gift certificates available for someone you love</li>
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TEAM -->
+      <section id="team">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="over">Our People</p>
+            <h2>Meet Our Team</h2>
+            <p>Request your favorite technician when you book online.</p>
+          </div>
+          <ul class="team-grid">
+            <li>Wendy</li>
+            <li>Mimi</li>
+            <li>Julie</li>
+            <li>Nicky</li>
+            <li>Lisa</li>
+            <li>Mindy</li>
+            <li>Mary</li>
+            <li>Kayla</li>
+          </ul>
+          <div class="team-cta">
+            <a class="btn btn-call" href="https://nail-assistant-backend.onrender.com/?salon=salon-1a187d9b&amp;for=customer">Book Online</a>
           </div>
         </div>
       </section>
